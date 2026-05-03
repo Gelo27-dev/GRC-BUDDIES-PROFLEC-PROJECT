@@ -28,9 +28,12 @@ h2 {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   background-color: #0f172a;
   gap: 30px;
   padding: 50px;
+  max-width: 2200px;
+  margin: 0 auto;
 }
 
 .hero-tag {
@@ -266,7 +269,7 @@ h2 {
   display: flex;
   flex-direction: column;
   height: 100%;
-  min-height: 520px;
+  min-height: 280px;
   width: 100%;
   transition:
     transform 0.25s ease,
@@ -827,34 +830,7 @@ h2 {
   }
 }
 
-/* Scroll Label */
-.scroll-label {
-  position: fixed;
-  bottom: 30px;
-  right: 30px;
-  background-color: #38bdf8;
-  color: #020617;
-  padding: 14px 24px;
-  border-radius: 50px;
-  cursor: pointer;
-  font-weight: bold;
-  font-size: 14px;
-  box-shadow: 0 10px 30px rgba(56, 189, 248, 0.4);
-  transition: 0.3s;
-  z-index: 50;
-}
 
-.scroll-label:hover {
-  background-color: #0ea5e9;
-  transform: translateY(-3px);
-  box-shadow: 0 15px 40px rgba(56, 189, 248, 0.5);
-}
-
-.scroll-label span {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
 
 /* Seller Mode Toggle */
 .hamburger-btn {
@@ -1324,6 +1300,123 @@ h2 {
   margin: 0;
   font-weight: 500;
 }
+
+
+.services-footer {
+  background: #09111f;
+  padding: 28px 20px 18px;
+  color: #e2e8f0;
+}
+
+.sf-summary-row {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto 20px;
+  align-items: start;
+}
+
+.sf-brand-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sf-footer-logo {
+  font-size: 20px;
+  margin: 0;
+}
+
+.sf-footer-copy {
+  margin: 0;
+  color: #cbd5e1;
+  line-height: 1.7;
+  max-width: 320px;
+  font-size: 13px;
+}
+
+.sf-footer-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.sf-link-group h4 {
+  color: #38bdf8;
+  font-size: 11px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  letter-spacing: 0.8px;
+}
+
+.sf-link-group ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.sf-link-group a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.sf-link-group a:hover {
+  color: #38bdf8;
+}
+
+.sf-legal-row {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding-top: 16px;
+  border-top: 1px solid rgba(56, 189, 248, 0.15);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.sf-legal-links {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.sf-legal-links a {
+  color: #cbd5e1;
+  text-decoration: none;
+}
+
+.sf-legal-links a:hover {
+  color: #38bdf8;
+}
+
+@media (max-width: 900px) {
+  .sf-summary-row {
+    grid-template-columns: 1fr;
+  }
+
+  .sf-footer-links {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .services-footer {
+    padding: 24px 16px 16px;
+  }
+
+  .sf-service-item {
+    flex: 1 1 calc(50% - 12px);
+  }
+}
+
 
 .success-btn {
   margin-top: 10px;

@@ -1,6 +1,6 @@
-import "./header.css";
+import "../styles/header.css";
 
-function Navbar() {
+function Navbar({ cartCount }) {
   return (
     <header className="navbar" role="banner">
       <a className="skip-link" href="#main-content">
@@ -21,7 +21,10 @@ function Navbar() {
             <a href="#shop">Shop</a>
           </li>
           <li>
-            <a href="#cart">Cart</a>
+            <a href="#cart" className="cart-link">
+              Cart{" "}
+              {cartCount > 0 && <span className="cart-count">{cartCount}</span>}
+            </a>
           </li>
           <li>
             <a href="#about">About</a>

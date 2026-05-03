@@ -29,7 +29,7 @@ function CheckoutForm({ groupedCart, cartTotal, onOrderConfirm, onSuccess }) {
     }
     if (
       !formData.phone.trim() ||
-      !/^[0-9\-\+\s\(\)]{10,}$/.test(formData.phone)
+      !/^[0-9+\-\s()]{10,}$/.test(formData.phone)
     ) {
       errors.phone = "Valid phone number is required";
     }

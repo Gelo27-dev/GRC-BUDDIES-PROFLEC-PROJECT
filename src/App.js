@@ -10,7 +10,7 @@ import { useCart } from "./hooks/useCart";
 import { useOrderHistory } from "./hooks/useOrderHistory";
 
 function App() {
-  const [menuOpen, setMenuOpen] = useState(false);
+  
   const cartHook = useCart();
   const orderHistoryHook = useOrderHistory();
 

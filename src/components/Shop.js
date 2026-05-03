@@ -1,4 +1,4 @@
-﻿import { useMemo, useState, useEffect } from "react";
+import { useMemo, useState } from "react";
 import "../styles/App.css";
 import products from "../utils/products";
 import CheckoutForm from "./CheckoutForm";
@@ -16,8 +16,8 @@ function Shop({
   clearCart,
   onOrderConfirm,
 }) {
-  const [showCheckout, setShowCheckout] = useState(false);
-  const [showScrollLabel, setShowScrollLabel] = useState(false);
+ 
+  
   const [showSuccessModal, setShowSuccessModal] = useState(false);
   const [selectedCategory, setSelectedCategory] = useState("All");
 
@@ -47,11 +47,7 @@ function Shop({
     }
   };
 
-  useEffect(() => {
-    const handleScroll = () => setShowScrollLabel(window.scrollY > 400);
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+
 
   return (
     <>
@@ -187,8 +183,6 @@ function Shop({
         isOpen={showSuccessModal}
         onClose={() => setShowSuccessModal(false)}
       />
-
-
     </>
   );
 }

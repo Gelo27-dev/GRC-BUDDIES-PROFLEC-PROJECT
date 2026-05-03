@@ -1,5 +1,5 @@
 import "./styles/App.css";
-import { useState } from "react";
+
 import Shop from "./components/Shop";
 import Navbar from "./components/header";
 import SidebarMenu from "./components/SidebarMenu";
